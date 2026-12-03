@@ -1,12 +1,12 @@
 :root {
-  --bg: #0d1117;
-  --bg-alt: #161b22;
-  --card: #1c2128;
-  --text: #e6edf3;
-  --muted: #8b949e;
-  --accent: #2f81f7;
-  --accent-hover: #58a6ff;
-  --border: #30363d;
+  --bg: #7f1d1d;           /* Deep red main background */
+  --bg-alt: #991b1b;       /* Slightly lighter red for alternating sections */
+  --card: #450a0a;         /* Dark crimson for cards & inputs */
+  --text: #ffffff;         /* Crisp white primary text */
+  --muted: #fecaca;        /* Soft light-red text for subtitles */
+  --accent: #f87171;       /* Bright coral-red for buttons & highlights */
+  --accent-hover: #fca5a5; /* Lighter hover state */
+  --border: #b91c1c;       /* Subtle red border */
 }
 
 * {
@@ -36,7 +36,7 @@ body {
 .navbar {
   position: sticky;
   top: 0;
-  background: rgba(13, 17, 23, 0.9);
+  background: rgba(127, 29, 29, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
   z-index: 100;
@@ -130,7 +130,7 @@ body {
 
 .badge {
   display: inline-block;
-  background: rgba(47, 129, 247, 0.15);
+  background: rgba(248, 113, 113, 0.2);
   color: var(--accent-hover);
   padding: 0.3rem 0.8rem;
   border-radius: 999px;
@@ -280,7 +280,7 @@ body {
 }
 
 .form-status {
-  color: #3fb950;
+  color: #86efac;
   font-size: 0.95rem;
 }
 
