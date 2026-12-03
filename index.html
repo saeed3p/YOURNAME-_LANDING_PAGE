@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">YourName<span>.dev</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn-outline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="container hero-content">
+      <p class="badge">Available for IT & Software Roles</p>
+      <h1>Hi, I'm <span class="highlight">Your Name</span>.<br>I build reliable systems & web solutions.</h1>
+      <p class="subtitle">
+        IT Specialist & Developer passionate about network infrastructure, cloud automation, and clean full-stack web applications.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Web Development</h3>
+          <p>HTML5, CSS3, JavaScript (ES6+), React, Node.js, REST APIs</p>
+        </div>
+        <div class="skill-card">
+          <h3>IT & Networking</h3>
+          <p>TCP/IP, DNS, Linux Administration, Windows Server, Active Directory</p>
+        </div>
+        <div class="skill-card">
+          <h3>Cloud & DevOps</h3>
+          <p>AWS, Docker, Git & GitHub, CI/CD Pipelines, Bash Scripting</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section bg-alt" id="projects">
+    <div class="container">
+      <div class="projects-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="infra">IT / Infra</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="web">
+          <span class="tag">Web App</span>
+          <h3>IT Helpdesk Ticketing Portal</h3>
+          <p>A responsive ticket tracking dashboard built with JavaScript and local storage/REST API integration.</p>
+          <a href="#" class="project-link">View Code &rarr;</a>
+        </article>
+
+        <article class="project-card" data-category="infra">
+          <span class="tag">Automation</span>
+          <h3>Server Health Monitor</h3>
+          <p>Automated Bash & Python script suite that checks uptime, CPU load, and alerts via webhook.</p>
+          <a href="#" class="project-link">View Code &rarr;</a>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <span class="tag">Frontend</span>
+          <h3>Personal Portfolio Landing Page</h3>
+          <p>Clean, accessible portfolio built from scratch using semantic HTML, CSS Grid, and vanilla JS.</p>
+          <a href="#" class="project-link">View Code &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container contact-wrapper">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="subtitle">Have a question, project idea, or job opportunity? Send a message below.</p>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
